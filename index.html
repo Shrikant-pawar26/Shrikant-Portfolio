@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Shrikant Pawar | AI & Machine Learning Student | Portfolio</title>
+    <meta name="description" content="Professional portfolio of Shrikant Pawar, an AI & Machine Learning student specializing in Python, data science, custom neural networks, and Power BI dashboards.">
+    <meta name="keywords" content="Shrikant Pawar, AI, Machine Learning, Python Developer, Data Analyst, Portfolio, Savitribai Phule Pune University, Power BI">
+    <meta name="author" content="Shrikant Pawar">
+    
+    <!-- Open Graph (Facebook/LinkedIn) Meta Tags -->
+    <meta property="og:title" content="Shrikant Pawar | AI & Machine Learning Student Portfolio">
+    <meta property="og:description" content="Explore interactive custom neural network demos, machine learning projects, and business intelligence dashboards.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://shrikantpawar.github.io">
+    
+    <!-- Fonts and Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- 0. Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-brain">
+                <!-- Glowing Brain Icon -->
+                <svg viewBox="0 0 512 512">
+                    <defs>
+                        <linearGradient id="loader-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#3b82f6" />
+                            <stop offset="100%" stop-color="#8b5cf6" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M416 192c0-8.6-1.5-17.1-4.3-25.2C407.4 150.3 392.4 128 368 128c-12.8 0-24.4 5.3-32.9 13.9C316.9 123.6 288.7 112 256 112c-29.6 0-55.5 9.6-74.8 24.8-8.5-8.7-20.1-12.8-33.2-12.8-24.4 0-39.4 22.3-43.7 38.8-2.8 8.1-4.3 16.6-4.3 25.2 0 17.6 6.3 33.7 16.7 46.4-1.1 4.4-1.7 9-1.7 13.6 0 22 13 41 32 50.1v17.9c0 26.5 21.5 48 48 48h16v16c0 17.7 14.3 32 32 32h64c17.7 0 32-14.3 32-32v-16h16c26.5 0 48-21.5 48-48v-17.9c19-9.1 32-28.1 32-50.1 0-4.6-.6-9.2-1.7-13.6 10.4-12.7 16.7-28.8 16.7-46.4z"/>
+                </svg>
+            </div>
+            <div class="loader-bar">
+                <div class="loader-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress"></div>
+
+    <!-- Floating Background Canvas Particles -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="nav-container">
+            <div class="logo-wrapper">
+                <a href="#" class="logo" aria-label="Shrikant Pawar Logo">
+                    <i class="fa-solid fa-brain"></i> Shrikant.AI
+                </a>
+            </div>
+            
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#timeline" class="nav-link">Journey</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#ai-lab" class="nav-link">AI Lab</a></li>
+                    <li><a href="#certificates" class="nav-link">Credentials</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle-btn" id="theme-btn" aria-label="Toggle dark/light theme">
+                    <i class="fa-solid fa-moon"></i>
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content reveal">
+                        <span class="hero-tag">Welcome to my universe</span>
+                        <h1 class="hero-title">Hi, I'm <span>Shrikant Pawar</span></h1>
+                        <div class="hero-typewriter">
+                            I am a <span id="typewriter-text"></span><span class="typewriter-cursor"></span>
+                        </div>
+                        <p class="hero-desc">
+                            An AI & Machine Learning student passionate about building smart architectures, training deep learning networks, and designing data-driven business intelligence solutions. Savitribai Phule Pune University Scholar.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="assets/resume.pdf" download="Shrikant_Pawar_Resume.pdf" class="btn btn-primary" aria-label="Download Shrikant Pawar's Resume">
+                                <i class="fa-solid fa-file-arrow-down"></i> Download Resume
+                            </a>
+                            <a href="#contact" class="btn btn-secondary" aria-label="Scroll to contact section">
+                                <i class="fa-solid fa-paper-plane"></i> Contact Me
+                            </a>
+                        </div>
+                        <div class="hero-socials">
+                            <a href="https://github.com" target="_blank" class="social-link" aria-label="GitHub Profile">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                            <a href="https://linkedin.com" target="_blank" class="social-link" aria-label="LinkedIn Profile">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href="mailto:shrikantpawar.ai@gmail.com" class="social-link" aria-label="Send Email">
+                                <i class="fa-regular fa-envelope"></i>
+                            </a>
+                            <a href="https://leetcode.com" target="_blank" class="social-link" aria-label="LeetCode Profile">
+                                <i class="fa-solid fa-code"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-avatar-wrapper reveal delay-200">
+                        <div class="avatar-backdrop"></div>
+                        <img src="images/profile.png" alt="Shrikant Pawar Professional Profile Portrait" class="hero-avatar">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. About Me -->
+        <section id="about">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">Discover</span>
+                    <h2 class="section-title">About Me</h2>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-info glass-card reveal p-4" style="padding: 30px;">
+                        <h3 class="hero-tag" style="font-size: 18px; margin-bottom: 12px;">Career Objective</h3>
+                        <p class="hero-desc" style="max-width: 100%; margin-bottom: 20px;">
+                            Aspiring AI & Machine Learning engineer looking to leverage robust programming skills and deep learning principles to solve real-world industrial challenges. Committed to writing efficient code, creating scalable predictive models, and translating unstructured data into actionable strategic insights.
+                        </p>
+                        
+                        <div class="about-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Name</span>
+                                <span class="detail-val">Shrikant Pawar</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Location</span>
+                                <span class="detail-val">Pune, India</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Role</span>
+                                <span class="detail-val">AI/ML Undergraduate</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Email</span>
+                                <span class="detail-val">shrikantpawar.ai@gmail.com</span>
+                            </div>
+                        </div>
+
+                        <div class="about-chips">
+                            <h4 class="chips-label">Core Interests</h4>
+                            <div class="chips-container">
+                                <span class="chip"><i class="fa-solid fa-brain"></i> Neural Networks</span>
+                                <span class="chip"><i class="fa-solid fa-chart-line"></i> Analytics</span>
+                                <span class="chip"><i class="fa-solid fa-robot"></i> Automation</span>
+                                <span class="chip"><i class="fa-solid fa-database"></i> Database Design</span>
+                            </div>
+                        </div>
+
+                        <div class="about-chips" style="margin-top: 25px;">
+                            <h4 class="chips-label">Languages Known</h4>
+                            <div class="chips-container">
+                                <span class="chip"><i class="fa-solid fa-language"></i> English (Fluent)</span>
+                                <span class="chip"><i class="fa-solid fa-language"></i> Hindi (Native)</span>
+                                <span class="chip"><i class="fa-solid fa-language"></i> Marathi (Mother Tongue)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-education reveal delay-200">
+                        <h3 class="hero-tag" style="font-size: 18px; margin-left: 10px;">Primary Education</h3>
+                        
+                        <div class="edu-card glass-card">
+                            <div class="edu-icon-box">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <div class="edu-details">
+                                <span class="edu-year">2022 - 2026</span>
+                                <h4 class="edu-title">Bachelor of Technology</h4>
+                                <span class="edu-school">Computer Science & Engineering (AI & ML)</span>
+                                <span class="edu-school">Savitribai Phule Pune University (SPPU)</span>
+                                <span class="edu-gpa">Current CGPA: 8.87 / 10.0</span>
+                            </div>
+                        </div>
+
+                        <div class="edu-card glass-card">
+                            <div class="edu-icon-box">
+                                <i class="fa-solid fa-school"></i>
+                            </div>
+                            <div class="edu-details">
+                                <span class="edu-year">2020 - 2022</span>
+                                <h4 class="edu-title">Higher Secondary Certificate (HSC)</h4>
+                                <span class="edu-school">Science Stream</span>
+                                <span class="edu-school">Maharashtra State Board</span>
+                                <span class="edu-gpa">Percentage: 86.50%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Skills -->
+        <section id="skills">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">Excellence</span>
+                    <h2 class="section-title">Technical Skillset</h2>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Column 1 -->
+                    <div class="skills-column reveal">
+                        <!-- Programming Category -->
+                        <div class="skills-category glass-card">
+                            <h3 class="skills-category-title"><i class="fa-solid fa-code"></i> Programming</h3>
+                            <div class="skills-list">
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-name">Python</span>
+                                        <span class="skill-percentage">90%</span>
+                                    </div>
+                                    <div class="skill-bar"><div class="skill-bar-fill" data-percentage="90%"></div></div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-name">SQL</span>
+                                        <span class="skill-percentage">85%</span>
+                                    </div>
+                                    <div class="skill-bar"><div class="skill-bar-fill" data-percentage="85%"></div></div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-name">Java</span>
+                                        <span class="skill-percentage">75%</span>
+                                    </div>
+                                    <div class="skill-bar"><div class="skill-bar-fill" data-percentage="75%"></div></div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-name">HTML5 / CSS3 / JavaScript</span>
+                                        <span class="skill-percentage">80%</span>
+                                    </div>
+                                    <div class="skill-bar"><div class="skill-bar-fill" data-percentage="80%"></div></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Machine Learning Category -->
+                        <div class="skills-category glass-card">
+                            <h3 class="skills-category-title"><i class="fa-solid fa-robot"></i> Machine Learning</h3>
+                            <div class="skills-list">
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-name">Scikit-Learn (Classification, Regression)</span>
+                                        <span class="skill-percentage">85%</span>
+                                    </div>
+                                    <div class="skill-bar"><div class="skill-bar-fill" data-percentage="85%"></div></div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-name">Mathematical Statistics & Probability</span>
+                                        <span class="skill-percentage">80%</span>
+                                    </div>
+                                    <div class="skill-bar"><div class="skill-bar-fill" data-percentage="80%"></div></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2 -->
+                    <div class="skills-column reveal delay-200">
+                        <!-- Data Science Category -->
+                        <div class="skills-category glass-card">
+                            <h3 class="skills-category-title"><i class="fa-solid fa-chart-pie"></i> Data Science</h3>
+                            <div class="skills-list">
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-name">Pandas & NumPy</span>
+                                        <span class="skill-percentage">88%</span>
+                                    </div>
+                                    <div class="skill-bar"><div class="skill-bar-fill" data-percentage="88%"></div></div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-name">Matplotlib & Seaborn</span>
+                                        <span class="skill-percentage">80%</span>
+                                    </div>
+                                    <div class="skill-bar"><div class="skill-bar-fill" data-percentage="80%"></div></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Data Visualization -->
+                        <div class="skills-category glass-card">
+                            <h3 class="skills-category-title"><i class="fa-solid fa-chart-column"></i> Visualization</h3>
+                            <div class="skills-list">
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-name">Power BI (DAX, Power Query)</span>
+                                        <span class="skill-percentage">88%</span>
+                                    </div>
+                                    <div class="skill-bar"><div class="skill-bar-fill" data-percentage="88%"></div></div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-name">Tableau</span>
+                                        <span class="skill-percentage">70%</span>
+                                    </div>
+                                    <div class="skill-bar"><div class="skill-bar-fill" data-percentage="70%"></div></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tools & Platforms -->
+                        <div class="skills-category glass-card">
+                            <h3 class="skills-category-title"><i class="fa-solid fa-wrench"></i> Developer Tools</h3>
+                            <div class="skills-list">
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-name">Git & GitHub</span>
+                                        <span class="skill-percentage">85%</span>
+                                    </div>
+                                    <div class="skill-bar"><div class="skill-bar-fill" data-percentage="85%"></div></div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-name">VS Code / Jupyter Notebooks</span>
+                                        <span class="skill-percentage">90%</span>
+                                    </div>
+                                    <div class="skill-bar"><div class="skill-bar-fill" data-percentage="90%"></div></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Experience & Education Timeline -->
+        <section id="timeline">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">Chronology</span>
+                    <h2 class="section-title">My Journey Timeline</h2>
+                </div>
+                
+                <div class="timeline-container reveal">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item timeline-item-left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card glass-card">
+                            <span class="timeline-date">2026</span>
+                            <h3 class="timeline-title">ISRO Hackathon finalist</h3>
+                            <span class="timeline-org">Indian Space Research Organisation (ISRO)</span>
+                            <p class="timeline-desc">
+                                Built an infrared weather imaging colorizer model using Conditional GANs, converting thermal maps to RGB. Finished in the top national tiers.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item timeline-item-right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card glass-card">
+                            <span class="timeline-date">2025</span>
+                            <h3 class="timeline-title">Data Analytics Trainee</h3>
+                            <span class="timeline-org">Academic Project & Dashboard Development</span>
+                            <p class="timeline-desc">
+                                Developed production-ready interactive sales dashboards in Power BI. Extracted insights from historical transactions databases.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item timeline-item-left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card glass-card">
+                            <span class="timeline-date">2024</span>
+                            <h3 class="timeline-title">Core AI/ML Specialization</h3>
+                            <span class="timeline-org">University Lab Studies</span>
+                            <p class="timeline-desc">
+                                Practiced model implementations, optimization algorithms, statistics foundations, and supervised classification methods.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 4 -->
+                    <div class="timeline-item timeline-item-right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card glass-card">
+                            <span class="timeline-date">2022</span>
+                            <h3 class="timeline-title">B.Tech Admission SPPU</h3>
+                            <span class="timeline-org">CSE (Artificial Intelligence & Machine Learning)</span>
+                            <p class="timeline-desc">
+                                Commenced formal technical education in engineering, starting with algorithms, data structures, and object-oriented programming.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Projects -->
+        <section id="projects">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">Creations</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card reveal">
+                        <div class="project-image-box">
+                            <span class="project-badge">Deep Learning</span>
+                            <img src="images/project-ml.png" alt="cGAN Satellite Image Colorization project thumbnail">
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">ISRO IR Colorizer (cGAN)</h3>
+                            <p class="project-desc">
+                                Conditional Generative Adversarial Networks designed to convert satellite infrared images to human-interpretable RGB color layouts. Optimizes weather analysis pipelines.
+                            </p>
+                            <div class="project-tags">
+                                <span class="project-tag">Python</span>
+                                <span class="project-tag">cGANs</span>
+                                <span class="project-tag">OpenCV</span>
+                                <span class="project-tag">PyTorch</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" class="btn btn-secondary" aria-label="View ISRO IR Colorizer source code on GitHub">
+                                    <i class="fa-brands fa-github"></i> Code
+                                </a>
+                                <a href="#" class="btn btn-primary" aria-label="View ISRO IR Colorizer live presentation demo">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card reveal delay-100">
+                        <div class="project-image-box">
+                            <span class="project-badge">Machine Learning</span>
+                            <img src="images/project-stock.png" alt="LSTM Stock price forecasting engine project thumbnail">
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">LSTM Stock Price Predictor</h3>
+                            <p class="project-desc">
+                                Recurrent neural network forecasting index prices with a 7-day lookback sequence window. Achieved a validation RMSE of less than 1.4% on index data.
+                            </p>
+                            <div class="project-tags">
+                                <span class="project-tag">Python</span>
+                                <span class="project-tag">LSTM</span>
+                                <span class="project-tag">TensorFlow</span>
+                                <span class="project-tag">Pandas</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" class="btn btn-secondary" aria-label="View LSTM Predictor source code on GitHub">
+                                    <i class="fa-brands fa-github"></i> Code
+                                </a>
+                                <a href="#" class="btn btn-primary" aria-label="View LSTM Predictor live charts demo">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card reveal delay-200">
+                        <div class="project-image-box">
+                            <span class="project-badge">Business Intelligence</span>
+                            <img src="images/project-bi.png" alt="Power BI sales intelligence dashboard project thumbnail">
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">BI Sales Analytics Dashboard</h3>
+                            <p class="project-desc">
+                                Interactive Power BI dashboard integrating complex DAX formulas to calculate year-over-year revenue growths, customer margins, and local supply chain bottlenecks.
+                            </p>
+                            <div class="project-tags">
+                                <span class="project-tag">Power BI</span>
+                                <span class="project-tag">DAX</span>
+                                <span class="project-tag">SQL Server</span>
+                                <span class="project-tag">Power Query</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" class="btn btn-secondary" aria-label="View dashboard assets on GitHub">
+                                    <i class="fa-brands fa-github"></i> Code
+                                </a>
+                                <a href="#" class="btn btn-primary" aria-label="View live Power BI dashboard demo">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. AI Lab Section -->
+        <section id="ai-lab">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">Playground</span>
+                    <h2 class="section-title">Interactive AI Lab</h2>
+                </div>
+                
+                <div class="glass-card ai-lab-wrapper reveal">
+                    <!-- Controls -->
+                    <div class="ai-lab-controls">
+                        <h3 class="ai-lab-title">Neural Network Boundary Visualizer</h3>
+                        <p class="ai-lab-desc">
+                            Train a 2-layer backpropagation neural network in your browser! Add data points dynamically or select a dataset pattern, then click "Train".
+                        </p>
+                        
+                        <div class="control-group">
+                            <label class="control-label" for="dataset-select">Select Dataset Pattern</label>
+                            <select id="dataset-select" class="control-select">
+                                <option value="xor">XOR Classification</option>
+                                <option value="circle">Concentric Circles</option>
+                                <option value="linear">Linearly Separable</option>
+                                <option value="custom">Clear & Draw Custom</option>
+                            </select>
+                        </div>
+                        
+                        <div class="control-group">
+                            <label class="control-label" for="lr-select">Learning Rate (&eta;)</label>
+                            <select id="lr-select" class="control-select">
+                                <option value="0.01">0.01 (Slow / Stable)</option>
+                                <option value="0.05">0.05</option>
+                                <option value="0.1" selected>0.10 (Standard)</option>
+                                <option value="0.3">0.30 (Fast)</option>
+                            </select>
+                        </div>
+
+                        <!-- Class Color Selector for Click Placements -->
+                        <div class="control-group">
+                            <label class="control-label">Draw Custom Point Class</label>
+                            <div style="display: flex; gap: 20px; align-items: center; margin-top: 4px;">
+                                <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; font-size: 14px;">
+                                    <input type="radio" name="class-select" id="class-cyan" checked style="accent-color: var(--accent-cyan);"> 
+                                    <span style="color: var(--accent-cyan); font-weight: 600;">Class 0 (Cyan)</span>
+                                </label>
+                                <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; font-size: 14px;">
+                                    <input type="radio" name="class-select" id="class-purple" style="accent-color: var(--accent-purple);"> 
+                                    <span style="color: var(--accent-purple); font-weight: 600;">Class 1 (Purple)</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="control-buttons-row">
+                            <button id="train-btn" class="btn btn-primary">
+                                <i class="fa-solid fa-play"></i> Train Model
+                            </button>
+                            <button id="reset-btn" class="btn btn-secondary">
+                                <i class="fa-solid fa-rotate-left"></i> Reset
+                            </button>
+                        </div>
+                        
+                        <div class="ai-lab-stats">
+                            <div class="stat-box">
+                                <span class="stat-label">Epochs</span>
+                                <span id="nn-epochs" class="stat-value">0</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-label">MSE Loss</span>
+                                <span id="nn-loss" class="stat-value">0.0000</span>
+                            </div>
+                            <div class="stat-box" style="grid-column: span 2; margin-top: 10px; border-top: 1px solid var(--card-border); padding-top: 10px;">
+                                <span class="stat-label">Accuracy Score</span>
+                                <span id="nn-acc" class="stat-value">0.0%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Visualizer Canvas -->
+                    <div class="ai-lab-visualizer">
+                        <div class="canvas-container">
+                            <canvas id="nn-canvas"></canvas>
+                        </div>
+                        <p class="canvas-hint">
+                            <i class="fa-solid fa-mouse"></i> Click on the canvas grid above to add training data points manually. Shift-click to place Purple dots instantly!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Achievements Section -->
+        <section id="achievements" style="padding: 60px 0; background: var(--bg-tertiary);">
+            <div class="container">
+                <div class="achievements-grid reveal">
+                    <!-- Stat 1 -->
+                    <div class="achievement-card glass-card">
+                        <div class="achievement-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <div id="counter-projects" class="achievement-number counter-val" data-target="12">0</div>
+                        <div class="achievement-title">Completed Projects</div>
+                    </div>
+                    
+                    <!-- Stat 2 -->
+                    <div class="achievement-card glass-card">
+                        <div class="achievement-icon"><i class="fa-solid fa-award"></i></div>
+                        <div id="counter-certificates" class="achievement-number counter-val" data-target="15">0</div>
+                        <div class="achievement-title">Verified Certificates</div>
+                    </div>
+
+                    <!-- Stat 3 -->
+                    <div class="achievement-card glass-card">
+                        <div class="achievement-icon"><i class="fa-solid fa-brain"></i></div>
+                        <div id="counter-problems" class="achievement-number counter-val" data-target="350">0</div>
+                        <div class="achievement-title">LeetCode Solutions</div>
+                    </div>
+
+                    <!-- Stat 4 -->
+                    <div class="achievement-card glass-card">
+                        <div class="achievement-icon"><i class="fa-solid fa-chart-simple"></i></div>
+                        <div id="counter-dashboards" class="achievement-number counter-val" data-target="8">0</div>
+                        <div class="achievement-title font-500">Power BI Dashboards</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Certificates -->
+        <section id="certificates">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">Qualifications</span>
+                    <h2 class="section-title">Verified Certifications</h2>
+                </div>
+                
+                <div class="certificates-grid">
+                    <!-- Certificate 1 -->
+                    <div class="certificate-card glass-card reveal">
+                        <div class="cert-image-box">
+                            <img src="images/certificate-placeholder.png" alt="Supervised Machine Learning Regression and Classification Certificate Credentials">
+                        </div>
+                        <div class="cert-info">
+                            <div>
+                                <h3 class="cert-title">Supervised Machine Learning: Regression and Classification</h3>
+                                <span class="cert-org">Coursera | DeepLearning.AI</span>
+                            </div>
+                            <a href="#" class="btn btn-secondary btn-sm" style="font-size: 12px; margin-top: 15px; padding: 8px 16px;" aria-label="Verify Coursera ML credential link">
+                                <i class="fa-solid fa-shield-halved"></i> Verify Credential
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 2 -->
+                    <div class="certificate-card glass-card reveal delay-100">
+                        <div class="cert-image-box">
+                            <img src="images/certificate-placeholder.png" alt="Deep Learning Specialization Coursera Credentials">
+                        </div>
+                        <div class="cert-info">
+                            <div>
+                                <h3 class="cert-title">Deep Learning Specialization</h3>
+                                <span class="cert-org">Coursera | DeepLearning.AI</span>
+                            </div>
+                            <a href="#" class="btn btn-secondary btn-sm" style="font-size: 12px; margin-top: 15px; padding: 8px 16px;" aria-label="Verify Coursera DL credential link">
+                                <i class="fa-solid fa-shield-halved"></i> Verify Credential
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 3 -->
+                    <div class="certificate-card glass-card reveal delay-200">
+                        <div class="cert-image-box">
+                            <img src="images/certificate-placeholder.png" alt="Power BI Data Analyst Associate PL-300 Certification Credentials">
+                        </div>
+                        <div class="cert-info">
+                            <div>
+                                <h3 class="cert-title">Power BI Data Analyst Associate (PL-300)</h3>
+                                <span class="cert-org">Microsoft Certified Credentials</span>
+                            </div>
+                            <a href="#" class="btn btn-secondary btn-sm" style="font-size: 12px; margin-top: 15px; padding: 8px 16px;" aria-label="Verify Microsoft PL-300 certification">
+                                <i class="fa-solid fa-shield-halved"></i> Verify Credential
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. Resume Summary Section -->
+        <section id="resume" style="background: var(--bg-tertiary); padding: 80px 0;">
+            <div class="container">
+                <div class="resume-wrapper reveal">
+                    <div class="resume-card glass-card">
+                        <div class="resume-icon"><i class="fa-regular fa-file-pdf"></i></div>
+                        <h2 class="section-title" style="font-size: 28px;">Curriculum Vitae Preview</h2>
+                        <p class="resume-summary-text">
+                            Need a comprehensive offline review? Get access to my detailed qualification history, academic score splits, tech stacks summary, and recommendations.
+                        </p>
+                        <a href="assets/resume.pdf" download="Shrikant_Pawar_Resume.pdf" class="btn btn-primary" aria-label="Download resume PDF file">
+                            <i class="fa-solid fa-download"></i> Download Resume PDF
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. Contact Section -->
+        <section id="contact">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">Connection</span>
+                    <h2 class="section-title">Contact Me</h2>
+                </div>
+                
+                <div class="contact-grid">
+                    <!-- Info Column -->
+                    <div class="contact-info-col reveal">
+                        <h3 class="ai-lab-title">Get in Touch</h3>
+                        <p class="ai-lab-desc">
+                            Feel free to reach out for internship opportunities, project collaborations, or technical discussions!
+                        </p>
+                        
+                        <div class="contact-details-list">
+                            <div class="contact-item">
+                                <div class="contact-icon-box"><i class="fa-regular fa-envelope"></i></div>
+                                <div class="contact-item-info">
+                                    <span class="contact-label">Email</span>
+                                    <span class="contact-val">shrikantpawar.ai@gmail.com</span>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon-box"><i class="fa-solid fa-phone"></i></div>
+                                <div class="contact-item-info">
+                                    <span class="contact-label">Phone</span>
+                                    <span class="contact-val">+91 98765 43210</span>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="contact-item-info">
+                                    <span class="contact-label">Location</span>
+                                    <span class="contact-val">Pune, Maharashtra, India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Embedded Map Placeholder -->
+                        <div class="map-card glass-card">
+                            <div class="map-placeholder">
+                                <i class="fa-regular fa-map"></i>
+                                <span>SPPU University Region, Pune</span>
+                                <span style="font-size: 11px; opacity: 0.6;">Interactive Map Integration</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Form Column -->
+                    <div class="contact-form-card glass-card reveal delay-200">
+                        <form id="contact-form" class="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="form-name" class="form-label">Full Name</label>
+                                <input type="text" id="form-name" class="form-input" placeholder="Your Name" required>
+                                <span class="form-error">Please enter your name.</span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-email" class="form-label">Email Address</label>
+                                <input type="email" id="form-email" class="form-input" placeholder="name@domain.com" required>
+                                <span class="form-error">Please enter a valid email address.</span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-subject" class="form-label">Subject</label>
+                                <input type="text" id="form-subject" class="form-input" placeholder="Subject Topic" required>
+                                <span class="form-error">Please enter a subject.</span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-message" class="form-label">Message</label>
+                                <textarea id="form-message" class="form-input" placeholder="How can I help you?" required></textarea>
+                                <span class="form-error">Please write a message.</span>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary" style="justify-content: center; width: 100%;">
+                                <i class="fa-solid fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 11. Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="footer-logo"><i class="fa-solid fa-brain"></i> Shrikant.AI</a>
+                    <p class="footer-desc">
+                        Undergraduate building intelligent AI/ML models, training neural nets, and engineering predictive solutions. SPPU Scholar.
+                    </p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#about">About Me</a></li>
+                        <li><a href="#skills">Skills Portfolio</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#ai-lab">Interactive AI Lab</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-title">Connect</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://github.com" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a></li>
+                        <li><a href="https://linkedin.com" target="_blank"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a></li>
+                        <li><a href="mailto:shrikantpawar.ai@gmail.com"><i class="fa-regular fa-envelope"></i> Email Contact</a></li>
+                        <li><a href="https://leetcode.com" target="_blank"><i class="fa-solid fa-code"></i> LeetCode</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Shrikant Pawar. All Rights Reserved. Built with HTML5, CSS3, & Modern Vanilla JS.</p>
+                <p>Designed for Recruiters & Tech Managers</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Scroll back to top of the page">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <!-- Success Toast Alert Container -->
+    <div class="toast-container">
+        <div class="toast" id="success-toast">
+            <i class="fa-regular fa-circle-check"></i>
+            <span>Message sent successfully! I will get back to you shortly.</span>
+        </div>
+    </div>
+
+    <!-- Core Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/particles.js"></script>
+</body>
+</html>
